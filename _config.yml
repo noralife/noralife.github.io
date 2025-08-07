@@ -30,8 +30,9 @@ github_username:  noralife
 theme: minima
 plugins:
   - jekyll-feed
-  - jekyll-target-blank
+gems:
   - jekyll-sitemap
+  - jekyll-target-blank
 
 # Exclude from processing.
 # The following items will not be processed, by default.
